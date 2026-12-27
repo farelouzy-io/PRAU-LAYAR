@@ -17,11 +17,26 @@ AUDIO = Path(__file__).resolve().with_name("lirik-praulayar.mp3")
 # Cue points measured from the supplied lirik-praulayar.mp4.
 # Each tuple: (start_seconds, end_seconds, lyric)
 CUES = [
-    (3.80, 8.60,  "Yo konco ning ngisik gembiro 😍😍😍"),
-    (9.10, 16.00, "Anglerap lerap banyune segoro 🌊🌊🌊"),
-    (17.10, 22.20, "Angliyak numpak prau layar 🥶🥶🥶"),
-    (22.70, 29.00, "Ing dino minggu keh pariwisoto"),
-    (30.00, 35.20, "Alon praune wis nengah"),
+    (3.80, 5.20,  "Yo konco"),
+    (5.20, 6.80,  "Ning ngisik"),
+    (6.80, 8.60,  "Gembiro 😍😍😍"),
+
+    (9.10, 11.50, "Anglerap-lerap"),
+    (11.50, 13.40, "Banyune"),
+    (13.40, 16.00, "Segoro 🌊🌊🌊"),
+
+    (17.10, 18.70, "Angliyak"),
+    (18.70, 20.20, "Numpak"),
+    (20.20, 22.20, "Prau Layar 🥶🥶🥶"),
+
+    (22.70, 24.20, "Ing dino"),
+    (24.20, 25.40, "Minggu"),
+    (25.40, 26.20, "Keh"),
+    (26.20, 29.00, "Pariwisoto"),
+    
+    (30.00, 31.80, "Alonnnn"),
+    (31.80, 33.50, "Prauneee"),
+    (33.50, 35.20, "Wis nengah"),
 ]
 
 RESET = "\033[0m"
