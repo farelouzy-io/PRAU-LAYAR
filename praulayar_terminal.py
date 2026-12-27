@@ -147,7 +147,6 @@ def main() -> int:
     try:
         for index, (start, end, lyric) in enumerate(CUES):
             type_line(lyric, timeline + start, timeline + end, colors[index % len(colors)] if color and colors else "")
-                      colors[index % len(colors)] if color and colors else ""
         # Let the last audio tail finish naturally.
         while player.poll() is None:
             time.sleep(0.08)
