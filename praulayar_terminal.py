@@ -110,7 +110,7 @@ def main() -> int:
     if color:
         print(PURPLE + "╭──────────────────────────────────────────────╮" + RESET)
         print(PURPLE + "│" + WHITE + "       PRAU LAYAR  /  TERMINAL LYRICS         " + PURPLE + "│" + RESET)
-        print(PURPLE + "│" + MUTED + "       Java-style timing • Original audio    " + PURPLE + "│" + RESET)
+        print(PURPLE + "│" + MUTED + "       Java-style timing • Original audio     " + PURPLE + "│" + RESET)
         print(PURPLE + "╰──────────────────────────────────────────────╯" + RESET)
         print(MUTED + "  Audio: " + str(audio_path.name) + RESET)
         print(MUTED + "  Sync : cue points from lirik-praulayar.mp4" + RESET)
